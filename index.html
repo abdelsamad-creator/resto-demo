@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#241F1A">
 <title>نظام المطعم — نموذج تجريبي</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,6 +67,13 @@
     display:flex;flex-direction:column;height:720px;max-height:calc(100dvh - 140px);position:relative;
   }
   @media(max-width:620px){
+    .top-in{padding:8px 12px;gap:8px;flex-wrap:nowrap}
+    .brand{font-size:14px}
+    .brand small{display:none}
+    .brand .mark{width:30px;height:30px;border-radius:9px;font-size:15px}
+    .tabs{padding:3px;gap:2px;scrollbar-width:none}
+    .tabs::-webkit-scrollbar{display:none}
+    .tab{padding:7px 9px;font-size:11.5px;gap:4px}
     .stage{padding:0}
     .phone{width:100%;height:calc(100dvh - 92px);max-height:none;border-radius:0;box-shadow:none;border:0}
     .wrap{padding:14px 12px}
@@ -570,7 +578,7 @@
 
   /* ---------------- render ---------------- */
   var TABS = [
-    {k:"client", t:"شاشة العميل", icon:"📱"},
+    {k:"client", t:"العميل", icon:"📱"},
     {k:"kitchen", t:"المطبخ", icon:"👨‍🍳"},
     {k:"tables", t:"الترابيزات", icon:"🗺️"},
     {k:"reports", t:"التقارير", icon:"📊"}
